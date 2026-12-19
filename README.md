@@ -22,3 +22,14 @@ harbor run -p tasks/sdcard-photo-recovery --agent nop
 ```
 
 These tasks have not had Harbor runs or frontier-agent difficulty calibration yet, so they are prototypes rather than benchmark-validated submissions. Their task READMEs include details and remaining checks.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["tabz-terminal-bench-3-test"]
+    root --> n0["tasks/ (24 files): Project file"]
+    root --> n1["CONTRIBUTING.md: Documentation"]
+```
